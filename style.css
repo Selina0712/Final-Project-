@@ -1,0 +1,162 @@
+@font-face{
+	font-family: "Redaction";
+	src:url("fonts/Redaction-Regular.ttf") format("truetype");
+}
+
+
+body {
+    margin: 0;
+    background-color: #FAF9F6;
+    color: #354F52;
+    font-family:"Redaction";
+    line-height: 2;
+    font-size:15px;
+}
+
+header{
+	display:flex;
+	align-items: center;
+	padding:20px 10px;
+	border-bottom: 1px solid #D8E5E3;
+}
+
+
+h1{
+	font-size:40px;
+	line-height: 1.5;
+	margin-bottom:10px;
+}
+
+h2{
+	font-size: 25px;
+	line-height: 1.0;
+	margin-bottom:10px;
+}
+
+p{
+	font-size:15px;
+
+}
+
+a:link{
+	color:#245957;
+}
+
+a:visited{
+	color:#2171B5;
+}
+
+a:hover{
+	color:#006B6B;
+}
+
+a:active{
+	color:#943D26;
+}
+
+/* ChatGPT helped me adjust the navigation alignment 
+and spacing using Flexbox.*/
+
+nav{
+	display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    font-size: 20px;
+}
+
+nav a {
+	color:#354F52;
+	text-decoration: none;
+}
+
+nav a:hover{
+	color:#008B8B;
+}
+
+main{
+	max-width: 1000px;
+    margin: 40px auto;
+    padding: 0 20px;
+}
+
+
+.introduction {
+   display:grid;
+   grid-template-columns:1fr;
+   gap:24px
+}
+
+.photo {
+	min-width:0;
+}
+
+.background {
+	padding:20px;
+	min-width:0;
+	background-color: #E9F1F0;
+}
+
+.card {
+	display:flex;
+	flex-direction:column;
+	padding:20px;
+	min-width:0;
+	background-color: #E9F1F0;
+}
+
+.photo img{
+	width:100%;
+	max-width: 450px;
+	height: auto;
+	display:block;
+}
+
+.card img{
+	width:100%;
+	height:auto;
+	display:block;
+}
+
+.card audio{
+	width:100%;
+}
+
+footer{
+	text-align: center;
+	padding:20px;
+	border-top: 1px solid #D8E5E3;
+}
+
+footer p{
+	margin:0;
+}
+
+#modeButton{
+	background-color: transparent;
+    border:none;
+    cursor: pointer;
+}
+
+@media(min-width: 769px){
+nav{
+	font-size: 20px;
+	max-width: 700px;
+	width:100%;
+	margin:auto;
+}
+
+.introduction{
+	grid-template-columns: 1fr 1fr;
+	gap:30px;
+	align-items: center;
+}
+.cardset{
+	display:grid;
+	grid-template-columns: 1fr 1fr 1fr;
+	gap:20px;
+}
+}
+
+
